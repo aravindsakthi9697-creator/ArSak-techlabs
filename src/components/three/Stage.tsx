@@ -91,7 +91,7 @@ export function Stage() {
           </div>
           <div className="mx-auto flex w-full max-w-[1240px] flex-wrap items-end justify-between gap-6 md:mt-8">
             <div>
-              <p className="max-w-[38ch] text-lg text-[#f3e3e1]">Creative websites. Powerful experiences. Custom digital solutions for ambitious brands.</p>
+              <p className="max-w-[38ch] text-lg text-[#f3e3e1]">Custom websites, online stores and promotional pages, designed and developed around your business.</p>
               <div className="pointer-events-auto mt-6 flex flex-wrap gap-3">
                 <A href="/#work" className="btn btn-light">Explore Our Work <Arrow /></A>
                 <A href="/#contact" className="btn btn-ghost bg-night/40">Start a Project</A>
@@ -104,12 +104,12 @@ export function Stage() {
         {mode === "live" && (
           <div data-caption className="gutter pointer-events-none invisible absolute inset-x-0 bottom-0 pb-8 md:pb-12">
             <div className="mx-auto flex max-w-[1240px] flex-wrap items-end justify-between gap-4">
-              <p className="display h-md max-w-[16ch] md:!text-[2.6rem]">Your product goes in. A storefront comes out.</p>
+              <p className="display h-md max-w-[16ch] md:!text-[2.6rem]">Your product goes in. A website comes out.</p>
               <div className="glass overflow-hidden rounded-2xl px-6 py-4 max-md:w-full">
                 <AnimatePresence mode="wait" initial={false}>
                   <motion.p key={p.slug} initial={{ y: 24, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: -24, opacity: 0 }} transition={{ duration: 0.2 }}>
                     <strong className="block text-2xl" style={{ fontFamily: p.font.css, fontWeight: 500 }}>{p.name}</strong>
-                    <span className="text-dust">{p.category} concept</span>
+                    <span className="text-dust">{p.category}, design concept</span>
                   </motion.p>
                 </AnimatePresence>
               </div>

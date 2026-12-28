@@ -5,7 +5,7 @@ import { site } from "@/config/site";
 import { services } from "@/data/content";
 import "./globals.css";
 
-const title = `${site.name} | Websites and online stores that sell`;
+const title = `${site.name} | Website design and development`;
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: { default: title, template: `%s | ${site.name}` },

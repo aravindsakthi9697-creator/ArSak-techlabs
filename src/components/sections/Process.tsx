@@ -14,7 +14,7 @@ export function Process() {
   return (
     <section ref={ref} id="process" tabIndex={-1} className="overflow-x-clip bg-oxblood">
       <div className="gutter mx-auto max-w-[1400px] py-24 md:py-36">
-        <Lines lines={["Watch a website", "get made"]} className="h-lg" />
+        <Lines lines={["From first idea", "to live website"]} className="h-lg" />
         <div className="mt-10 grid gap-x-16 lg:mt-4 lg:grid-cols-[1.15fr_1fr]">
           <div className="sticky top-[84px] z-10 -mx-1 self-start bg-oxblood px-1 py-3 lg:top-0 lg:flex lg:h-svh lg:items-center lg:py-0"><Build step={step} /></div>
           <ol data-steps className="relative max-lg:mt-6">
@@ -41,7 +41,7 @@ function Build({ step }: { step: number }) {
   const at = (n: number) => step >= n;
   const T = "transition-all duration-700 ease-studio";
   const notes = [{ t: "Who buys?", x: 8, y: 14, r: -5 }, { t: "What stops them?", x: 40, y: 34, r: 3 }, { t: "One clear goal", x: 14, y: 60, r: -2 }, { t: "Success = orders", x: 54, y: 68, r: 5 }];
-  const say = ["Sticky notes from the first workshop", "A sitemap", "The approved design", "The design as code", "The same page on every screen", "Live"][step];
+  const say = ["Sticky notes from the first conversation", "A sitemap", "The approved design", "The design as code", "The same page on every screen", "Live"][step];
   return (
     <div className="scene w-full" role="img" aria-label={`Illustration: ${say}`}>
       <div className={`relative mx-auto aspect-[4/3] w-full max-w-[660px] max-lg:aspect-[16/10] ${T}`} style={{ transform: at(5) ? "none" : at(2) ? "rotateY(9deg) rotateX(4deg)" : "rotateY(16deg) rotateX(9deg)" }}>

@@ -5,4 +5,5 @@
 @font-face { font-family: "Cormorant Variable"; src: url("./fonts/cormorant.woff2") format("woff2"); font-weight: 300 700; font-display: swap; }
 @font-face { font-family: "Young Serif"; src: url("./fonts/young-serif.woff2") format("woff2"); font-weight: 400; font-display: swap; }
 @font-face { font-family: "Bagel Fat One"; src: url("./fonts/bagel-fat-one.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Fraunces Variable"; src: url("./fonts/fraunces.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
 @font-face { font-family: "Marcellus"; src: url("./fonts/marcellus.woff2") format("woff2"); font-weight: 400; font-display: swap; }

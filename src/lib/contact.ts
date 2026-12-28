@@ -1,7 +1,7 @@
 import { z } from "zod";
 
-export const websiteTypes = ["Online store", "Business website", "Landing page", "Portfolio", "Redesign", "Not sure yet"] as const;
-export const budgets = ["Under $2,000", "$2,000 to $5,000", "$5,000 to $10,000", "Over $10,000", "Let's discuss"] as const;
+export const websiteTypes = ["Custom website", "Online store", "Promotional page", "Business website", "Landing page", "Redesign", "Shopify store", "Not sure yet"] as const;
+export const budgets = ["€399 to €799", "€799 to €1,499", "€1,499 to €3,000", "Over €3,000", "Custom quote"] as const;
 
 /** Shared by the form and the API route, so both apply the same rules. */
 export const enquirySchema = z.object({

@@ -1,27 +1,35 @@
 export const principles = [
-  { title: "Creative design", body: "Every site starts from your product, not from a theme. The layout, type and motion are drawn for you." },
-  { title: "Custom development", body: "Hand-written, typed components that your next developer will be glad to inherit." },
-  { title: "E-commerce solutions", body: "Storefronts on Shopify or headless commerce, with the path to checkout planned first." },
-  { title: "User-friendly experiences", body: "Clear navigation, readable type and controls that work by touch, mouse and keyboard." },
-  { title: "Modern technologies", body: "React, Next.js, Three.js and GSAP, used where they earn their weight." },
+  { title: "Creative design", body: "Layouts, colours and motion shaped around your brand, so your website looks like nobody else's." },
+  { title: "Custom development", body: "Clean, organised code written for your project and ready to grow with it." },
+  { title: "E-commerce solutions", body: "Online stores with a clear catalogue, a simple cart and a smooth route to payment." },
+  { title: "User-friendly experiences", body: "Easy navigation and readable pages that work by touch, mouse and keyboard." },
+  { title: "Modern technologies", body: "Next.js, React, Shopify and 3D on the web, chosen to suit what you need." },
 ];
 
 export const services = [
-  { id: "design", title: "Custom website design", body: "An original visual identity for your site, designed screen by screen." },
-  { id: "commerce", title: "E-commerce development", body: "Product pages, cart and checkout built to make buying easy." },
-  { id: "shopify", title: "Shopify website development", body: "Custom themes and sections your team can edit without us." },
-  { id: "business", title: "Business websites", body: "A corporate site that explains what you do and brings in enquiries." },
-  { id: "landing", title: "Landing page development", body: "One page, one goal, ready for your next campaign." },
-  { id: "redesign", title: "Website redesign", body: "Keep what works, rebuild what doesn't, and protect your search rankings." },
-  { id: "uiux", title: "UI/UX design", body: "User flows, wireframes and prototypes you can click before we build." },
-  { id: "care", title: "Website maintenance", body: "Updates, backups, monitoring and small improvements every month." },
+  { id: "design", title: "Custom website development", body: "A website designed and built from scratch around your brand and your goals." },
+  { id: "commerce", title: "E-commerce website development", body: "An online store with a product catalogue, shopping cart and payment integration." },
+  { id: "promo", title: "Single-page promotional websites", body: "One memorable page to present a product, a brand or an event." },
+  { id: "business", title: "Business websites", body: "A professional site that explains what you do and makes it easy to contact you." },
+  { id: "landing", title: "Landing pages", body: "A focused page that guides visitors towards one clear action." },
+  { id: "redesign", title: "Website redesign", body: "A fresh design and a better experience for the website you already have." },
+  { id: "shopify", title: "Shopify development", body: "A Shopify store styled to match your brand and set up for your products." },
+];
+
+/** Shown as the last card in Services. It is a way to get in touch, not a service. */
+export const customRequest = { id: "custom", title: "Something different?", body: "Tell us what you have in mind and we'll prepare a custom quote." };
+
+export const packages = [
+  { name: "Starter website", price: "€399", fit: "For a simple, professional start online.", cta: "Choose Starter", features: ["Single-page website", "Responsive design", "Contact section", "Basic animations", "Email and WhatsApp integration"] },
+  { name: "Business website", price: "€799", fit: "For companies that need room to explain what they do.", cta: "Choose Business", features: ["Up to 5 pages", "Custom website design", "Responsive development", "Modern animations", "Contact form", "Basic SEO setup"] },
+  { name: "E-commerce website", price: "€1,499", fit: "For brands ready to sell their products online.", cta: "Choose E-commerce", features: ["Online shopping website", "Product catalogue", "Shopping cart", "Payment integration", "Responsive design", "Basic store setup"] },
 ];
 
 export const steps = [
-  { title: "Discovery", body: "We learn your business, your customers and what the site has to achieve.", out: "You get a written brief" },
-  { title: "Strategy", body: "Pages, content and user journeys are mapped before anyone picks a colour.", out: "You get a sitemap and plan" },
-  { title: "UI/UX design", body: "We design key screens, then the full system. You review clickable prototypes.", out: "You get approved designs" },
-  { title: "Development", body: "Design becomes fast, typed, reusable code. You follow along on a private link.", out: "You get a working build" },
-  { title: "Testing", body: "Phones, tablets, browsers, keyboards and slow connections. We fix what we find.", out: "You get a tested site" },
-  { title: "Launch", body: "We go live, set up analytics, hand over and stay close for the first weeks.", out: "You get a live website" },
+  { title: "Discovery", body: "We talk about your business, your customers and what the website needs to do.", out: "Result: a clear project brief" },
+  { title: "Strategy", body: "We plan the pages, the content and the path visitors take before design begins.", out: "Result: an agreed site structure" },
+  { title: "UI/UX design", body: "We design the look and feel of your website and refine it with your feedback.", out: "Result: a design you approve" },
+  { title: "Development", body: "We turn the approved design into a fast, responsive website.", out: "Result: a working website" },
+  { title: "Testing", body: "We check the site on phones, tablets and computers, and fix what we find.", out: "Result: a site ready to launch" },
+  { title: "Launch", body: "Once you are happy, we publish your website and it is ready to share.", out: "Result: your website, live" },
 ];

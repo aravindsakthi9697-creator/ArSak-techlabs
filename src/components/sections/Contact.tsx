@@ -63,12 +63,12 @@ export function Contact() {
       <div className="absolute inset-x-0 top-0 -z-10 h-[1100px] bg-gradient-to-b from-night/60 via-oxblood/60 to-oxblood" />
       <div className="absolute inset-x-0 top-0 -z-10 h-[1100px] bg-gradient-to-r from-night/80 via-night/45 to-transparent" />
       <div className="gutter mx-auto max-w-[1400px] py-24 md:py-36">
-        <Lines lines={["Have an Idea?", "Let's Build Something", "Extraordinary."]} className="h-xl" />
+        <Lines lines={["Let's Build", "Something Great", "Together."]} className="h-xl" />
         <div className="mt-14 grid grid-cols-1 items-start gap-10 md:mt-20 lg:grid-cols-[1fr_1.7fr] lg:gap-16">
           <div className="grid grid-cols-1 gap-4 lg:sticky lg:top-28">
-            <p className="max-w-[36ch] text-lg">Tell us what you are making. If you would rather talk first, choose the way that suits you.</p>
-            <a href={whatsappLink()} target="_blank" rel="noreferrer" className="glass group rounded-2xl p-6 transition-colors hover:bg-signal-deep"><span className="block text-dust group-hover:text-white">WhatsApp</span><span className="text-xl font-semibold">{site.whatsappLabel}</span></a>
-            <a href={`mailto:${site.email}`} className="glass group rounded-2xl p-6 transition-colors hover:bg-signal-deep"><span className="block text-dust group-hover:text-white">Email</span><span className="text-[clamp(15px,4.4vw,20px)] font-semibold [overflow-wrap:anywhere]">{site.email}</span></a>
+            <p className="max-w-[36ch] text-lg">Have a business idea or need a professional website? Let's discuss your project and create a digital experience that works for your business.</p>
+            <a href={whatsappLink()} target="_blank" rel="noreferrer" className="glass group rounded-2xl p-6 transition-colors hover:bg-signal-deep"><span className="block text-dust group-hover:text-white">Chat on WhatsApp</span><span className="text-xl font-semibold">{site.whatsappLabel}</span></a>
+            <a href={`mailto:${site.email}`} className="glass group rounded-2xl p-6 transition-colors hover:bg-signal-deep"><span className="block text-dust group-hover:text-white">Send an email</span><span className="text-[clamp(15px,4.4vw,20px)] font-semibold [overflow-wrap:anywhere]">{site.email}</span></a>
           </div>
           <div className="glass rounded-[28px] p-6 md:p-10">
             <AnimatePresence mode="wait" initial={false}>
@@ -94,9 +94,9 @@ export function Contact() {
                   <div className="field"><label htmlFor="business">Business name <span className="font-normal text-dust">(optional)</span></label><input id="business" name="business" autoComplete="organization" defaultValue={ready?.business} /></div>
                   <Chips name="type" legend="Website type" options={websiteTypes} value={ready?.type} aria={aria("type")}>{err("type")}</Chips>
                   <Chips name="budget" legend="Project budget" options={budgets} value={ready?.budget} aria={aria("budget")}>{err("budget")}</Chips>
-                  <div className="field"><label htmlFor="message">Project description</label><textarea id="message" name="message" rows={5} placeholder="What do you sell, who buys it, and when would you like to launch?" defaultValue={ready?.message} {...aria("message")} />{err("message")}</div>
+                  <div className="field"><label htmlFor="message">Project description</label><textarea id="message" name="message" rows={5} placeholder="What does your business do, and what should the website help you achieve?" defaultValue={ready?.message} {...aria("message")} />{err("message")}</div>
                   <div aria-hidden className="absolute -left-[9999px]"><label>Leave this empty<input name="website" tabIndex={-1} autoComplete="off" /></label></div>
-                  <button type="submit" disabled={status === "sending"} className="btn btn-light min-h-15 text-lg">{status === "sending" ? "Sending" : "Send my project"}</button>
+                  <button type="submit" disabled={status === "sending"} className="btn btn-light min-h-15 text-lg">{status === "sending" ? "Sending" : "Send my enquiry"}</button>
                 </motion.form>
               )}
             </AnimatePresence>

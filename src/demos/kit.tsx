@@ -63,7 +63,7 @@ export function DemoFooter({ project: p, line }: { project: Project; line: strin
   return (
     <footer className="gutter flex flex-wrap items-end justify-between gap-6 border-t border-current/20 py-10">
       <div><p className="text-4xl">{p.name}</p><p className="mt-1">{line}</p></div>
-      <p className="max-w-[44ch]">Designed and built by {site.name}. {p.name} is a fictional brand, and its products and prices are samples. <A href={`/work/${p.slug}`} className="underline underline-offset-4">Read the case</A></p>
+      <p className="max-w-[44ch]">Designed and built by {site.name}. {p.name} is a fictional brand, and its products and prices are samples.</p>
     </footer>
   );
 }

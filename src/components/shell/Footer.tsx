@@ -13,7 +13,7 @@ export function Footer() {
     <footer ref={ref} className="gutter overflow-clip bg-night pt-20">
       <div className="mx-auto grid max-w-[1240px] gap-12 sm:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1.4fr_1fr]">
         <div className="grid content-start gap-5">
-          <p className="max-w-[24ch] text-2xl font-medium leading-snug">Websites worth a second look.</p>
+          <p className="max-w-[24ch] text-2xl font-medium leading-snug">Professional websites, built around your business.</p>
           <a href={`mailto:${site.email}`} className="link w-fit py-2 font-semibold text-[#ff8a75]">{site.email}</a>
         </div>
         <FootNav title="Explore" items={site.nav} />
@@ -30,7 +30,7 @@ export function Footer() {
       </div>
       <div className="mx-auto flex max-w-[1240px] flex-wrap justify-between gap-x-8 gap-y-2 border-t border-white/15 py-6 text-[15px] text-dust">
         <p>© {new Date().getFullYear()} {site.legalName}. All rights reserved.</p>
-        <p>All featured brands are fictional concept projects.</p>
+        <p>Stores in the 3D intro are design concepts.</p>
       </div>
     </footer>
   );

@@ -1,7 +1,7 @@
 "use client";
 import { motion, useMotionValue, useSpring, useTransform } from "motion/react";
 import type { PointerEvent } from "react";
-import { projects, type Project } from "@/data/projects";
+import { portfolio, type PortfolioProject } from "@/data/portfolio";
 import { useFinePointer, useReducedMotion } from "@/lib/env";
 import { gsap, useGsap } from "@/lib/gsap";
 import { A } from "@/lib/nav";
@@ -11,15 +11,15 @@ export function Work() {
   return (
     <section id="work" tabIndex={-1} className="bg-night pt-24 md:pt-36">
       <div className="gutter mx-auto mb-14 flex max-w-[1400px] flex-wrap items-end justify-between gap-8 md:mb-20">
-        <Lines lines={["Six stores.", "Go on, use them."]} className="h-lg" />
-        <p className="max-w-[40ch] text-dust">These are concept projects for fictional brands, designed and built by us. Every one opens as a working site you can click, filter and add to a bag.</p>
+        <Lines lines={["Two projects.", "See them live."]} className="h-lg" />
+        <p className="max-w-[40ch] text-dust">Demo projects we have designed and developed from start to finish. Open each one and explore it for yourself.</p>
       </div>
-      {projects.map((p, i) => <WorkCard key={p.slug} project={p} flip={i % 2 === 1} />)}
+      {portfolio.map((p, i) => <WorkCard key={p.slug} project={p} flip={i % 2 === 1} />)}
     </section>
   );
 }
 
-function WorkCard({ project: p, flip }: { project: Project; flip: boolean }) {
+function WorkCard({ project: p, flip }: { project: PortfolioProject; flip: boolean }) {
   const fine = useFinePointer(), still = useReducedMotion();
   const mx = useMotionValue(0), my = useMotionValue(0);
   const sx = useSpring(mx, { stiffness: 110, damping: 18 }), sy = useSpring(my, { stiffness: 110, damping: 18 });
@@ -43,25 +43,24 @@ function WorkCard({ project: p, flip }: { project: Project; flip: boolean }) {
     });
   });
 
-  const dark = p.slug === "watch" || p.slug === "furniture";
   return (
     <article ref={ref} className="card px-2 pb-2 sm:px-3 sm:pb-3 lg:[@media(min-height:700px)]:sticky lg:[@media(min-height:700px)]:top-0" onPointerMove={move} onPointerLeave={() => { mx.set(0); my.set(0); }}>
       <div className="overflow-clip rounded-[28px] md:rounded-[36px]" style={{ background: p.colors.ground, color: p.colors.ink, transformOrigin: "50% 0" }}>
         <div className={`mx-auto grid max-w-[1480px] items-center gap-10 px-6 pb-8 pt-10 md:px-12 lg:min-h-[calc(100svh-24px)] lg:gap-14 lg:pb-12 lg:pt-28 ${flip ? "lg:grid-cols-[1.5fr_1fr]" : "lg:grid-cols-[1fr_1.5fr]"}`}>
           <div className={`relative z-10 ${flip ? "lg:order-2" : ""}`}>
-            <p className="font-medium">{p.category}, concept project</p>
-            <h3 className="mt-3 text-[clamp(3.4rem,7vw,7rem)] leading-[.95]" style={{ fontFamily: p.font.css, fontWeight: p.slug === "electronics" ? 800 : p.slug === "beauty" ? 600 : 400, letterSpacing: "-.03em" }}>{p.name}</h3>
+            <p className="font-medium">{p.category}, demo project</p>
+            <h3 className="mt-3 text-[clamp(3.4rem,7vw,7rem)] leading-[.95]" style={{ fontFamily: p.font.title, fontWeight: p.font.weight, letterSpacing: "-.03em" }}>{p.name}</h3>
             <p className="mt-5 max-w-[38ch] text-lg">{p.summary}</p>
             <p className="mt-5 max-w-[42ch]"><strong className="font-semibold">Built with</strong> {p.tech.join(", ")}</p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <A href={`/demo/${p.slug}`} aria-label={`View live demo of ${p.name}`} className={`btn ${dark ? "btn-light" : "btn-ink"}`}>View Live Demo <Arrow /></A>
+              <a href={p.url} target="_blank" rel="noreferrer" aria-label={`View live demo of ${p.name} (opens in a new tab)`} className={`btn ${p.dark ? "btn-light" : "btn-ink"}`}>View Live Demo <Arrow /></a>
               <A href={`/work/${p.slug}`} aria-label={`View project details for ${p.name}`} className="btn btn-ghost">View Project Details</A>
             </div>
           </div>
-          <A href={`/demo/${p.slug}`} tabIndex={-1} aria-hidden data-cursor={`Open ${p.name}`} className="scene block">
+          <a href={p.url} target="_blank" rel="noreferrer" tabIndex={-1} aria-hidden data-cursor={`Open ${p.name}`} className="scene block">
             <div data-swing className="p3d">
               <motion.div className="p3d relative pb-[9%]" style={{ rotateX, rotateY }}>
-                <div className="browser"><div className="browser-bar"><i /><i /><i /><span className="ml-3">{p.name.toLowerCase()}.example</span></div>
+                <div className="browser"><div className="browser-bar"><i /><i /><i /><span className="ml-3 truncate">{p.url.replace("https://", "")}</span></div>
                   <div className="shot" style={{ ["--shot-h" as string]: "35.3%" }}><Pic name={`screens/${p.slug}`} wide={1200} w={1200} h={2040} sizes="(min-width:1024px) 58vw, 92vw" /></div></div>
                 <motion.div className={`absolute bottom-0 w-[19%] overflow-hidden rounded-[clamp(10px,1.6vw,24px)] border-[clamp(3px,.45vw,6px)] border-[#1d1a1b] shadow-[0_30px_50px_-12px_rgb(0_0_0/.55)] ${flip ? "right-[4%]" : "left-[4%]"}`} style={{ z: 70, x: px, y: py }}>
                   <Pic name={`screens/${p.slug}-m`} wide={600} w={600} h={1236} sizes="14vw" className="block w-full" />
@@ -71,7 +70,7 @@ function WorkCard({ project: p, flip }: { project: Project; flip: boolean }) {
                 </motion.div>
               </motion.div>
             </div>
-          </A>
+          </a>
         </div>
       </div>
     </article>

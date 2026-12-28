@@ -3,7 +3,7 @@ import { principles } from "@/data/content";
 import { gsap, useGsap } from "@/lib/gsap";
 import { CutPic, Rise } from "../ui/Bits";
 
-const text = "We are a creative web development studio. We take the thing you make, find the angle that makes people want it, and build a website around that view.";
+const text = "We are ArSak TechLabs, a web design and development studio. We create websites that present your business clearly, look unmistakably yours and turn visitors into customers.";
 
 export function About() {
   const ref = useGsap<HTMLElement>((el) => {

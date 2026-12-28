@@ -15,19 +15,19 @@ export function Why() {
   return (
     <section id="why" tabIndex={-1} className="bg-paper text-night">
       <div className="gutter mx-auto max-w-[1400px] py-24 md:py-36">
-        <div className="mb-14 flex flex-wrap items-end justify-between gap-8"><Lines lines={["Don't take our", "word for it"]} className="h-lg" /><p className="max-w-[36ch] text-ash">Seven reasons to choose us. You can test most of them right here.</p></div>
+        <div className="mb-14 flex flex-wrap items-end justify-between gap-8"><Lines lines={["Don't take our", "word for it"]} className="h-lg" /><p className="max-w-[36ch] text-ash">Seven reasons to work with us, and you can try most of them right here.</p></div>
         <Rise className="grid gap-3 md:grid-cols-6">
           <Responsive />
           <Speed />
-          <Cell title="Unique custom designs" body="Six brands, six voices. No theme, no template, no two alike." className="bg-white md:col-span-3">
+          <Cell title="Unique custom designs" body="Six of our design concepts, each with its own personality. Your brand gets the same treatment." className="bg-white md:col-span-3">
             <ul className="grid grid-cols-3 gap-2">{projects.map((p) => <li key={p.slug} className="grid h-24 place-items-center rounded-xl text-[clamp(1.15rem,2vw,1.8rem)] leading-none" style={{ background: p.colors.ground, color: p.colors.ink, fontFamily: p.font.css }}>{p.name}</li>)}</ul>
           </Cell>
           <Letters />
-          <Cell title="User-focused design" body="Real labels, strong contrast and full keyboard support. Press Tab anywhere on this site and see." className="bg-white md:col-span-2">
+          <Cell title="User-focused design" body="Clear labels, strong contrast and full keyboard support. Press Tab on this page to try it." className="bg-white md:col-span-2">
             <div aria-hidden className="grid place-items-center py-6"><div className="flex gap-2">{["Tab", "Enter", "Esc"].map((k) => <kbd key={k} className="grid h-14 min-w-14 place-items-center rounded-xl border border-night/20 border-b-4 bg-paper px-4 font-sans font-semibold">{k}</kbd>)}</div></div>
           </Cell>
-          <Cell title="SEO-friendly structure" body="Server-rendered pages, clean headings and structured data, so search engines read every word." className="bg-white md:col-span-2">
-            <div className="rounded-xl bg-paper p-5"><p className="text-[15px] text-ash">{site.url.replace("https://", "")}</p><p className="mt-1 text-lg font-semibold leading-snug text-[#1a3fb0]">{site.name}: websites and online stores that sell</p><p className="mt-1 line-clamp-2 text-[15px]">{site.description}</p></div>
+          <Cell title="SEO-friendly structure" body="Clean headings, page descriptions and structured data that help search engines understand your site." className="bg-white md:col-span-2">
+            <div className="rounded-xl bg-paper p-5"><p className="text-[15px] text-ash">{site.url.replace("https://", "")}</p><p className="mt-1 text-lg font-semibold leading-snug text-[#1a3fb0]">{site.name}: professional websites and online stores</p><p className="mt-1 line-clamp-2 text-[15px]">{site.description}</p></div>
           </Cell>
           <Scale />
         </Rise>
@@ -80,7 +80,7 @@ function Letters() {
     });
   };
   return (
-    <Cell title="Modern animations" body="Movement that responds to you and guides the eye. Run your cursor across the word." className="bg-night text-white md:col-span-3">
+    <Cell title="Modern animations" body="Motion that guides the eye and brings your brand to life. Run your cursor across the word." className="bg-night text-white md:col-span-3">
       <p aria-hidden onPointerMove={move} className="flex h-full min-h-36 cursor-default touch-pan-y select-none items-center text-[clamp(4rem,8.4vw,8rem)] leading-none">
         {[...word].map((l, i) => <span key={i} data-l className="inline-block transition-all duration-300 ease-out" style={{ fontWeight: 300 + i * 100, fontStretch: `${76 + i * 9}%`, letterSpacing: "-.03em" }}>{l}</span>)}
       </p>
@@ -92,7 +92,7 @@ function Scale() {
   const [n, setN] = useState(1);
   const sizes = [6, 24, 96], count = sizes[n];
   return (
-    <Cell title="Scalable solutions" body="Built from reusable parts, so the store that opens with six products is ready for thousands." className="bg-white md:col-span-2">
+    <Cell title="Scalable solutions" body="Built from reusable parts, so your website can grow along with your business." className="bg-white md:col-span-2">
       <div>
         <div className="grid h-32 content-start gap-[3px]" style={{ gridTemplateColumns: `repeat(${[6, 12, 24][n]}, 1fr)` }} aria-hidden>{Array.from({ length: count }, (_, i) => <span key={i} className="block aspect-square rounded-[3px]" style={{ background: projects[(i * 5) % 6].colors.ground }} />)}</div>
         <div className="mt-4 flex gap-2" role="group" aria-label="Catalogue size">{sizes.map((s, i) => <button key={s} type="button" aria-pressed={i === n} onClick={() => setN(i)} className={`min-h-11 flex-1 rounded-full font-semibold transition-colors ${i === n ? "bg-night text-white" : "bg-paper"}`}><span className="sr-only">Show </span>{s}<span className="sr-only"> products</span></button>)}</div>

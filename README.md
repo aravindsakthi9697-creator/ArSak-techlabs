@@ -1,6 +1,6 @@
 # ArSak TechLabs
 
-Portfolio website for a web design and development agency, with a live 3D hero, six working concept storefronts, case studies and an enquiry form.
+Portfolio website for a web design and development agency, with a live 3D hero, two featured projects, pricing and an enquiry form.
 
 ## Run it
 
@@ -16,8 +16,9 @@ Production: `npm run build`, then `npm start`. It deploys to any Next.js host, s
 | What | Where |
 | --- | --- |
 | Name, email, WhatsApp, social links | `src/config/site.ts` |
-| Projects: text, colours, technology | `src/data/projects.ts` |
-| Services, process, studio copy | `src/data/content.ts` |
+| Featured projects: text, links, colours | `src/data/portfolio.ts` |
+| Design concepts in the 3D intro | `src/data/projects.ts` |
+| Services, packages and prices, process | `src/data/content.ts` |
 | Colours, type, buttons | `src/app/globals.css` (`@theme` block) |
 | Logo | `src/components/ui/Mark.tsx` and `src/app/icon.svg` |
 | Demo storefronts | `src/demos/` |
@@ -45,4 +46,4 @@ Next.js (App Router), React, TypeScript, Tailwind CSS, React Three Fiber, GSAP S
 
 The 3D loads after the text, stops when off screen, and runs a lighter scene on phones. Visitors who prefer reduced motion, or have no WebGL, get a still image.
 
-Product models and images were made for this project. All brands, products and prices in the demos are fictional.
+Product models and images were made for this project. Brands, products and prices in the 3D intro and its demo stores are fictional. Screenshots of the two featured projects come from those websites.
